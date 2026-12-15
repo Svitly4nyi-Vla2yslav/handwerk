@@ -73,9 +73,14 @@ The build command runs the TypeScript type check first and then creates the Vite
 
 ### Preview the production build
 
+Build first, then start Vite’s local server for the generated `dist/` output:
+
 ```bash
+npm run build
 npm run preview
 ```
+
+`npm run preview` serves the existing production bundle; it does not rebuild the project after source changes.
 
 ## Verification before deployment
 
