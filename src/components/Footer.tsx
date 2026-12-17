@@ -1,3 +1,4 @@
+import { DeveloperCredit } from '../DeveloperCredit';
 import { company, mainServices, navigation } from '../data/siteContent';
 import { BrandMark, BrandText } from '../styles/primitives';
 import {
@@ -88,6 +89,7 @@ export function Footer() {
         <span>Demo-Adresse und Demo-Kontaktdaten können im nächsten Schritt ersetzt werden.</span>
         <span>Lokaler Fokus: Hildesheim und umliegende Orte.</span>
       </FooterBottom>
+      <DeveloperCredit />
     </FooterShell>
   );
 }
